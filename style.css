@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  color: #888;
+}
+
+/* Hero */
+
+.hero {
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+}
+
+.discipline {
+  font-size: 1.25rem;
+  font-weight: 300;
+  margin-top: 0.5rem;
+  color: #ccc;
+}
+
+.tagline {
+  margin-top: 1rem;
+  font-weight: 300;
+  color: #888;
+}
+
+/* Projects grid */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.project {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+}
+
+.thumb {
+  aspect-ratio: 4 / 3;
+  background: #111;
+  border: 1px solid #222;
+}
+
+.project h3 {
+  font-size: 0.875rem;
+  font-weight: 400;
+  margin-top: 0.75rem;
+  min-height: 1.25em;
+}
+
+/* About */
+
+.about p {
+  font-size: 1.125rem;
+  font-weight: 300;
+  max-width: 40ch;
+  line-height: 1.6;
+}
+
+/* Contact */
+
+.contact ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 300;
+  border-bottom: 1px solid #333;
+  padding-bottom: 2px;
+}
+
+.contact a:hover {
+  border-color: #fff;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
